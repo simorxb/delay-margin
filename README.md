@@ -121,7 +121,7 @@ Largest stable sample time, with the output written at the next tick:
 - **300 random loops (PID with filtered derivative)**: with a total delay of up to 90% of the delay margin, none is unstable. At 110%, 294 are.
 
 ### Limits
-- **Output written as soon as it is computed**: the delay becomes $0.5~T_s$ plus the compute time. This version can call an unstable loop stable when the sampling is slow. In the random loops, it held in every case with $T_s~\omega_p \leq 0.5$, which is about 12 samples per cycle at $\omega_p$.
+- **Output written as soon as it is computed**: the delay becomes $0.5 T_s$ plus the compute time. This version can call an unstable loop stable when the sampling is slow. In the random loops, it held in every case with $T_s \omega_p \leq 0.5$, which is about 12 samples per cycle at $\omega_p$.
 - **Discretization method**: the results are for Tustin. With a zero-order hold conversion of the controller, the limit for controller 1 drops from 87.9 ms to 75.3 ms.
 - **Linear loops only**: actuator saturation and integrator windup are not included.
 
